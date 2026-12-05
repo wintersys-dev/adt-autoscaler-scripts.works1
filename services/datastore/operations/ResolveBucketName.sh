@@ -35,7 +35,7 @@
 set -e
 
 # Resolve HOME from environment or fallback /home/homedir.dat
-if [ -z "${HOME}" ] && [ -r /home/homedir.dat ]
+if [ -r /home/homedir.dat ]
 then
         HOME="$(cat /home/homedir.dat)"
 [ -r "${HOME}/utilities/config/Environment.sh" ] && . "${HOME}/utilities/config/Environment.sh"
